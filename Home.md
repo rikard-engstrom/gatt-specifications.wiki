@@ -1,3 +1,3 @@
 # GATT Specifications
 
-[Services](Services.md)
+[Services](Services)
