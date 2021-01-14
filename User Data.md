@@ -1,0 +1,38 @@
+# User Data
+uuid: 181C
+type: org.bluetooth.service.user_data
+xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.user_data.xml
+
+| Characteristic | UUID | Type | Link | 
+| --- | --- | --- | --- |
+| First Name | 2A8A | org.bluetooth.characteristic.first_name | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.first_name.xml) |
+| Last Name | 2A90 | org.bluetooth.characteristic.last_name | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.last_name.xml) |
+| Email Address | 2A87 | org.bluetooth.characteristic.email_address | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.email_address.xml) |
+| Age | 2A80 | org.bluetooth.characteristic.age | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.age.xml) |
+| Date of Birth | 2A85 | org.bluetooth.characteristic.date_of_birth | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.date_of_birth.xml) |
+| Gender | 2A8C | org.bluetooth.characteristic.gender | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.gender.xml) |
+| Weight | 2A98 | org.bluetooth.characteristic.weight | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.weight.xml) |
+| Height | 2A8E | org.bluetooth.characteristic.height | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.height.xml) |
+| VO2 Max | 2A96 | org.bluetooth.characteristic.vo2_max | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.vo2_max.xml) |
+| Heart Rate Max | 2A8D | org.bluetooth.characteristic.heart_rate_max | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.heart_rate_max.xml) |
+| Resting Heart Rate | 2A92 | org.bluetooth.characteristic.resting_heart_rate | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.resting_heart_rate.xml) |
+| Maximum Recommended Heart Rate | 2A91 | org.bluetooth.characteristic.maximum_recommended_heart_rate | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.maximum_recommended_heart_rate.xml) |
+| Aerobic Threshold | 2A7F | org.bluetooth.characteristic.aerobic_threshold | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.aerobic_threshold.xml) |
+| Anaerobic Threshold | 2A83 | org.bluetooth.characteristic.anaerobic_threshold | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.anaerobic_threshold.xml) |
+| Sport Type for Aerobic and Anaerobic Thresholds | 2A93 | org.bluetooth.characteristic.sport_type_for_aerobic_and_anaerobic_thresholds | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.sport_type_for_aerobic_and_anaerobic_thresholds.xml) |
+| Date of Threshold Assessment | 2A86 | org.bluetooth.characteristic.date_of_threshold_assessment | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.date_of_threshold_assessment.xml) |
+| Waist Circumference | 2A97 | org.bluetooth.characteristic.waist_circumference | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.waist_circumference.xml) |
+| Hip Circumference | 2A8F | org.bluetooth.characteristic.hip_circumference | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.hip_circumference.xml) |
+| Fat Burn Heart Rate Lower Limit | 2A88 | org.bluetooth.characteristic.fat_burn_heart_rate_lower_limit | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.fat_burn_heart_rate_lower_limit.xml) |
+| Fat Burn Heart Rate Upper Limit | 2A89 | org.bluetooth.characteristic.fat_burn_heart_rate_upper_limit | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.fat_burn_heart_rate_upper_limit.xml) |
+| Aerobic Heart Rate Lower Limit | 2A7E | org.bluetooth.characteristic.aerobic_heart_rate_lower_limit | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.aerobic_heart_rate_lower_limit.xml) |
+| Aerobic Heart Rate Upper Limit | 2A84 | org.bluetooth.characteristic.aerobic_heart_rate_upper_limit | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.aerobic_heart_rate_upper_limit.xml) |
+| Anaerobic Heart Rate Lower Limit | 2A81 | org.bluetooth.characteristic.anaerobic_heart_rate_lower_limit | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.anaerobic_heart_rate_lower_limit.xml) |
+| Anaerobic Heart Rate Upper Limit | 2A82 | org.bluetooth.characteristic.anaerobic_heart_rate_upper_limit | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.anaerobic_heart_rate_upper_limit.xml) |
+| Five Zone Heart Rate Limits | 2A8B | org.bluetooth.characteristic.five_zone_heart_rate_limits | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.five_zone_heart_rate_limits.xml) |
+| Three Zone Heart Rate Limits | 2A94 | org.bluetooth.characteristic.three_zone_heart_rate_limits | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.three_zone_heart_rate_limits.xml) |
+| Two Zone Heart Rate Limit |  | org.bluetooth.characteristic.two_zone_heart_rate_limit | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.two_zone_heart_rate_limit.xml) |
+| Database Change Increment | 2A99 | org.bluetooth.characteristic.database_change_increment | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.database_change_increment.xml) |
+| User Index | 2A9A | org.bluetooth.characteristic.user_index | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.user_index.xml) |
+| User Control Point | 2A9F | org.bluetooth.characteristic.user_control_point | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.user_control_point.xml) |
+| Language | 2AA2 | org.bluetooth.characteristic.language | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.language.xml) |
