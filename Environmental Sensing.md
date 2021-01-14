@@ -1,6 +1,6 @@
 uuid: 181A\
 type: org.bluetooth.service.environmental_sensing\
-xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.environmental_sensing.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.environmental_sensing.xml)\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.environmental_sensing.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.environmental_sensing.xml)
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |
@@ -25,3 +25,4 @@ xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.envi
 | Magnetic Declination |  | org.bluetooth.characteristic.magnetic_declination | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.magnetic_declination.xml) |
 | Magnetic Flux Density - 2D |  | org.bluetooth.characteristic.magnetic_flux_density_2D | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.magnetic_flux_density_2D.xml) |
 | Magnetic Flux Density - 3D |  | org.bluetooth.characteristic.magnetic_flux_density_3D | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.magnetic_flux_density_3D.xml) |
+[Back to services](https://github.com/rikard-engstrom/gatt-specifications/wiki/Services)

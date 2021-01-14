@@ -1,6 +1,6 @@
 uuid: 1821\
 type: org.bluetooth.service.indoor_positioning\
-xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.indoor_positioning.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.indoor_positioning.xml)\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.indoor_positioning.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.indoor_positioning.xml)
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |
@@ -13,3 +13,4 @@ xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.indo
 | Altitude | 2AB3 | org.bluetooth.characteristic.altitude | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.altitude.xml) |
 | Uncertainty | 2AB4 | org.bluetooth.characteristic.uncertainty | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.uncertainty.xml) |
 | Location Name | 2AB5 | org.bluetooth.characteristic.location_name | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.location_name.xml) |
+[Back to services](https://github.com/rikard-engstrom/gatt-specifications/wiki/Services)

@@ -1,6 +1,6 @@
 uuid: 183A\
 type: org.bluetooth.service.insulin_delivery\
-xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.insulin_delivery.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.insulin_delivery.xml)\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.insulin_delivery.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.insulin_delivery.xml)
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |
@@ -13,3 +13,4 @@ xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.insu
 | IDD Command Data | 2B26 | org.bluetooth.characteristic.idd_command_data | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.idd_command_data.xml) |
 | IDD Record Access Control Point | 2B27 | org.bluetooth.characteristic.idd_record_access_control_point | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.idd_record_access_control_point.xml) |
 | IDD History Data | 2B28 | org.bluetooth.characteristic.idd_history_data | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.idd_history_data.xml) |
+[Back to services](https://github.com/rikard-engstrom/gatt-specifications/wiki/Services)

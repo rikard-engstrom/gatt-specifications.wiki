@@ -1,6 +1,6 @@
 uuid: 1825\
 type: org.bluetooth.service.object_transfer\
-xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.object_transfer.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.object_transfer.xml)\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.object_transfer.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.object_transfer.xml)
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |
@@ -16,3 +16,4 @@ xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.obje
 | Object List Control Point | 2AC6 | org.bluetooth.characteristic.object_list_control_point | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.object_list_control_point.xml) |
 | Object List Filter | 2AC7 | org.bluetooth.characteristic.object_list_filter | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.object_list_filter.xml) |
 | Object Changed | 2AC8 | org.bluetooth.characteristic.object_changed | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.object_changed.xml) |
+[Back to services](https://github.com/rikard-engstrom/gatt-specifications/wiki/Services)

@@ -1,6 +1,6 @@
 uuid: 1826\
 type: org.bluetooth.service.fitness_machine\
-xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.fitness_machine.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.fitness_machine.xml)\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.fitness_machine.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.fitness_machine.xml)
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |
@@ -19,3 +19,4 @@ xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.fitn
 | Supported Heart Rate Range | 2AD7 | org.bluetooth.characteristic.supported_heart_rate_range | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.supported_heart_rate_range.xml) |
 | Fitness Machine Control Point | 2AD9 | org.bluetooth.characteristic.fitness_machine_control_point | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.fitness_machine_control_point.xml) |
 | Fitness Machine Status | 2ADA | org.bluetooth.characteristic.fitness_machine_status | [xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Characteristics/org.bluetooth.characteristic.fitness_machine_status.xml) |
+[Back to services](https://github.com/rikard-engstrom/gatt-specifications/wiki/Services)
