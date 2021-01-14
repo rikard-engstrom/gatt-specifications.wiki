@@ -1,7 +1,6 @@
-# Fitness Machine
-uuid: 1826
-type: org.bluetooth.service.fitness_machine
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.fitness_machine.xml
+uuid: 1826\
+type: org.bluetooth.service.fitness_machine\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.fitness_machine.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.fitness_machine.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

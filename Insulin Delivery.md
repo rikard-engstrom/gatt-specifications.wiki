@@ -1,7 +1,6 @@
-# Insulin Delivery
-uuid: 183A
-type: org.bluetooth.service.insulin_delivery
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.insulin_delivery.xml
+uuid: 183A\
+type: org.bluetooth.service.insulin_delivery\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.insulin_delivery.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.insulin_delivery.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

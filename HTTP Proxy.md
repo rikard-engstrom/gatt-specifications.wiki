@@ -1,7 +1,6 @@
-# HTTP Proxy
-uuid: 1823
-type: org.bluetooth.service.http_proxy
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.http_proxy.xml
+uuid: 1823\
+type: org.bluetooth.service.http_proxy\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.http_proxy.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.http_proxy.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

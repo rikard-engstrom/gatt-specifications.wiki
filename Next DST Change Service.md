@@ -1,7 +1,6 @@
-# Next DST Change Service
-uuid: 1807
-type: org.bluetooth.service.next_dst_change
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.next_dst_change.xml
+uuid: 1807\
+type: org.bluetooth.service.next_dst_change\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.next_dst_change.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.next_dst_change.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

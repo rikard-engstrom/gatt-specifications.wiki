@@ -1,7 +1,6 @@
-# Generic Access
-uuid: 1800
-type: org.bluetooth.service.generic_access
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.generic_access.xml
+uuid: 1800\
+type: org.bluetooth.service.generic_access\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.generic_access.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.generic_access.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

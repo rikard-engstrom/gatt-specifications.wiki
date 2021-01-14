@@ -1,7 +1,6 @@
-# Human Interface Device
-uuid: 1812
-type: org.bluetooth.service.human_interface_device
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.human_interface_device.xml
+uuid: 1812\
+type: org.bluetooth.service.human_interface_device\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.human_interface_device.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.human_interface_device.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

@@ -1,7 +1,6 @@
-# Continuous Glucose Monitoring
-uuid: 181F
-type: org.bluetooth.service.continuous_glucose_monitoring
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.continuous_glucose_monitoring.xml
+uuid: 181F\
+type: org.bluetooth.service.continuous_glucose_monitoring\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.continuous_glucose_monitoring.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.continuous_glucose_monitoring.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

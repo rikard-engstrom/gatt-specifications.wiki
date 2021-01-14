@@ -1,7 +1,6 @@
-# Reconnection Configuration
-uuid: 1829
-type: org.bluetooth.service.reconnection_configuration
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.reconnection_configuration.xml
+uuid: 1829\
+type: org.bluetooth.service.reconnection_configuration\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.reconnection_configuration.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.reconnection_configuration.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

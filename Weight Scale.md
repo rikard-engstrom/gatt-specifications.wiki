@@ -1,7 +1,6 @@
-# Weight Scale
-uuid: 181D
-type: org.bluetooth.service.weight_scale
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.weight_scale.xml
+uuid: 181D\
+type: org.bluetooth.service.weight_scale\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.weight_scale.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.weight_scale.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

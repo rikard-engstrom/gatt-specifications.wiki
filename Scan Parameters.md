@@ -1,7 +1,6 @@
-# Scan Parameters
-uuid: 1813
-type: org.bluetooth.service.scan_parameters
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.scan_parameters.xml
+uuid: 1813\
+type: org.bluetooth.service.scan_parameters\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.scan_parameters.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.scan_parameters.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

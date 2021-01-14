@@ -1,7 +1,6 @@
-# Device Information
-uuid: 180A
-type: org.bluetooth.service.device_information
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.device_information.xml
+uuid: 180A\
+type: org.bluetooth.service.device_information\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.device_information.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.device_information.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

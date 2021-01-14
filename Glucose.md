@@ -1,7 +1,6 @@
-# Glucose
-uuid: 1808
-type: org.bluetooth.service.glucose
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.glucose.xml
+uuid: 1808\
+type: org.bluetooth.service.glucose\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.glucose.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.glucose.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

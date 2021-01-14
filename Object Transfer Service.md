@@ -1,7 +1,6 @@
-# Object Transfer Service
-uuid: 1825
-type: org.bluetooth.service.object_transfer
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.object_transfer.xml
+uuid: 1825\
+type: org.bluetooth.service.object_transfer\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.object_transfer.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.object_transfer.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

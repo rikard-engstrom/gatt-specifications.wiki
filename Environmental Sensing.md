@@ -1,7 +1,6 @@
-# Environmental Sensing
-uuid: 181A
-type: org.bluetooth.service.environmental_sensing
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.environmental_sensing.xml
+uuid: 181A\
+type: org.bluetooth.service.environmental_sensing\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.environmental_sensing.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.environmental_sensing.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

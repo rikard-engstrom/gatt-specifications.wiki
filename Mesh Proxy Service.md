@@ -1,7 +1,6 @@
-# Mesh Proxy Service
-uuid: 1828
-type: org.bluetooth.service.mesh_proxy
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.mesh_proxy.xml
+uuid: 1828\
+type: org.bluetooth.service.mesh_proxy\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.mesh_proxy.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.mesh_proxy.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

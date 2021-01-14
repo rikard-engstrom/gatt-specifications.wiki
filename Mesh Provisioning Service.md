@@ -1,7 +1,6 @@
-# Mesh Provisioning Service
-uuid: 1827
-type: org.bluetooth.service.mesh_provisioning
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.mesh_provisioning.xml
+uuid: 1827\
+type: org.bluetooth.service.mesh_provisioning\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.mesh_provisioning.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.mesh_provisioning.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

@@ -1,7 +1,6 @@
-# Reference Time Update Service
-uuid: 1806
-type: org.bluetooth.service.reference_time_update
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.reference_time_update.xml
+uuid: 1806\
+type: org.bluetooth.service.reference_time_update\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.reference_time_update.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.reference_time_update.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

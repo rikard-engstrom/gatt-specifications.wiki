@@ -1,7 +1,6 @@
-# Blood Pressure
-uuid: 1810
-type: org.bluetooth.service.blood_pressure
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.blood_pressure.xml
+uuid: 1810\
+type: org.bluetooth.service.blood_pressure\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.blood_pressure.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.blood_pressure.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

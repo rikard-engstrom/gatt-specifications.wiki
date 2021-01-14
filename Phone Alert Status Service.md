@@ -1,7 +1,6 @@
-# Phone Alert Status Service
-uuid: 180E
-type: org.bluetooth.service.phone_alert_status
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.phone_alert_status.xml
+uuid: 180E\
+type: org.bluetooth.service.phone_alert_status\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.phone_alert_status.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.phone_alert_status.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

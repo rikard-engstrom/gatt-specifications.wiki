@@ -1,7 +1,6 @@
-# Pulse Oximeter Service
-uuid: 1822
-type: org.bluetooth.service.pulse_oximeter
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.pulse_oximeter.xml
+uuid: 1822\
+type: org.bluetooth.service.pulse_oximeter\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.pulse_oximeter.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.pulse_oximeter.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

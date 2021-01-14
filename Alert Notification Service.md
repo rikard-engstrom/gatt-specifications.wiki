@@ -1,7 +1,6 @@
-# Alert Notification Service
-uuid: 1811
-type: org.bluetooth.service.alert_notification
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.alert_notification.xml
+uuid: 1811\
+type: org.bluetooth.service.alert_notification\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.alert_notification.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.alert_notification.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

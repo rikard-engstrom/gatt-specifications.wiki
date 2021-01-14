@@ -1,7 +1,6 @@
-# Cycling Power
-uuid: 1818
-type: org.bluetooth.service.cycling_power
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.cycling_power.xml
+uuid: 1818\
+type: org.bluetooth.service.cycling_power\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.cycling_power.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.cycling_power.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

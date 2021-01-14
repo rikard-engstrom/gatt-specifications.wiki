@@ -1,7 +1,6 @@
-# Indoor Positioning
-uuid: 1821
-type: org.bluetooth.service.indoor_positioning
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.indoor_positioning.xml
+uuid: 1821\
+type: org.bluetooth.service.indoor_positioning\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.indoor_positioning.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.indoor_positioning.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

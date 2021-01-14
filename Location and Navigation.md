@@ -1,7 +1,6 @@
-# Location and Navigation
-uuid: 1819
-type: org.bluetooth.service.location_and_navigation
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.location_and_navigation.xml
+uuid: 1819\
+type: org.bluetooth.service.location_and_navigation\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.location_and_navigation.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.location_and_navigation.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

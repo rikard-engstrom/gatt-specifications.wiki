@@ -1,7 +1,6 @@
-# Automation IO
-uuid: 1815
-type: org.bluetooth.service.automation_io
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.automation_io.xml
+uuid: 1815\
+type: org.bluetooth.service.automation_io\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.automation_io.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.automation_io.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

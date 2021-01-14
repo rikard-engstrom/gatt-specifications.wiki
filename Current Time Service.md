@@ -1,7 +1,6 @@
-# Current Time Service
-uuid: 1805
-type: org.bluetooth.service.current_time
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.current_time.xml
+uuid: 1805\
+type: org.bluetooth.service.current_time\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.current_time.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.current_time.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

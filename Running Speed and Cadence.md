@@ -1,7 +1,6 @@
-# Running Speed and Cadence
-uuid: 1814
-type: org.bluetooth.service.running_speed_and_cadence
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.running_speed_and_cadence.xml
+uuid: 1814\
+type: org.bluetooth.service.running_speed_and_cadence\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.running_speed_and_cadence.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.running_speed_and_cadence.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

@@ -1,7 +1,6 @@
-# Immediate Alert
-uuid: 1802
-type: org.bluetooth.service.immediate_alert
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.immediate_alert.xml
+uuid: 1802\
+type: org.bluetooth.service.immediate_alert\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.immediate_alert.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.immediate_alert.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

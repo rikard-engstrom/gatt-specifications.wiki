@@ -1,7 +1,6 @@
-# Health Thermometer
-uuid: 1809
-type: org.bluetooth.service.health_thermometer
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.health_thermometer.xml
+uuid: 1809\
+type: org.bluetooth.service.health_thermometer\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.health_thermometer.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.health_thermometer.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |

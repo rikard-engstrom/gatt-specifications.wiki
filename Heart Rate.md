@@ -1,7 +1,6 @@
-# Heart Rate
-uuid: 180D
-type: org.bluetooth.service.heart_rate
-xml: https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.heart_rate.xml
+uuid: 180D\
+type: org.bluetooth.service.heart_rate\
+xml: [https://www.bluetooth.com/.../Gatt/Xml/Services/org.bluetooth.service.heart_rate.xml](https://www.bluetooth.com/wp-content/uploads/Sitecore-Media-Library/Gatt/Xml/Services/org.bluetooth.service.heart_rate.xml)\
 
 | Characteristic | UUID | Type | Link | 
 | --- | --- | --- | --- |
